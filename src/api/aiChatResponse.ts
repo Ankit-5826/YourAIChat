@@ -40,4 +40,3 @@ const getAiChatResponse = async (
 
 export { getAiChatResponse };
 
-// "AQ.Ab8RN6LTZrEYmMunnfMTVTYAMjFm5ZhYgAZ10SSwiwbSJ21nVg";
