@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { Dispatch, SetStateAction } from "react";
+
 interface ApiKeyModalProps {
   //   onSave: (apiKey: string) => void;
   //   onClose: () => void;
@@ -15,6 +16,15 @@ const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ setApiKey }) => {
     localStorage.setItem("API_KEY", btoa(aiKey));
     setApiKey(true);
   };
+  const downloadPdf = ()=>{
+       const link = document.createElement("a");
+
+    link.href = "../../public/Gemini_API_Key_Guide.pdf";
+    link.download = "guide.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
   const closeApiKeyPopup = () => {
     setApiKey(true);
   };
@@ -43,6 +53,7 @@ const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ setApiKey }) => {
         />
 
         <div className="api-help">Get your key from Google AI Studio</div>
+        <div className="api-help" style={{color: "#8b6cff"}} onClick={downloadPdf}>Download API Guide</div>
 
         <div className="api-actions">
           <button className="cancel-btn" onClick={closeApiKeyPopup}>
