@@ -1,5 +1,5 @@
 import type { Conversation } from "../utils/DataConversationTypes";
-import loadingIcon from "../assets/svgs/ChatLoading.svg";
+import loadingIcon from "../assets/svgs/chatLoading.svg";
 import { useEffect, useRef } from "react";
 export default function ChatsBox({
   currentConversation,
