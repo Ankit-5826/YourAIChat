@@ -53,7 +53,7 @@ const ApiKeyModal: React.FC<ApiKeyModalProps> = ({ setApiKey }) => {
         />
 
         <div className="api-help">Get your key from Google AI Studio</div>
-        <div className="api-help" style={{color: "#8b6cff"}} onClick={downloadPdf}>Download API Guide</div>
+        <div className="api-help" style={{color: "#8b6cff", cursor : "pointer"}} onClick={downloadPdf}>Download API Guide</div>
 
         <div className="api-actions">
           <button className="cancel-btn" onClick={closeApiKeyPopup}>
